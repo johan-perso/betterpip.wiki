@@ -14,7 +14,7 @@ Affiche la version actuellement installée de votre BetterPip.
 
 Permet d'initialiser un fichier `python-package.json` dans le dossier actuel via un assistant. Ce fichier permet d'ajouter certaines informations à votre projet, telle que son nom et son créateur.
 
-*similaire à [`npm link`](https://docs.npmjs.com/cli/v8/commands/npm-link)*
+*similaire à [`npm init`](https://docs.npmjs.com/cli/v8/commands/npm-init)*
 
 
 ## `install` / `i`
@@ -148,5 +148,3 @@ Le script vérifiera si BetterPip est installé sur le système :
 ```
 betterpip build
 ```
-
-
